@@ -1,3 +1,6 @@
-Welcome to the IS_2019 wiki!
+Administación de la configuración: 
 
-[Administración de la configuración](https://github.com/florenciamaneiro/IS_2019/wiki/Admistración-de-la-configuración)
+[Modelo de branches](https://github.com/florenciamaneiro/IS_2019/wiki/Modelo-de-branches)
+[Versionado de código fuente](https://github.com/florenciamaneiro/IS_2019/wiki/Admistración-de-la-configuración)
+
+
