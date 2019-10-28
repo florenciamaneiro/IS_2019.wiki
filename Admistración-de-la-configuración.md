@@ -7,15 +7,15 @@ Todo incremento en el sistema que constituya una versión debe ser discriminado 
 
 A continuación se realiza una recomendación de la utilización para versionado
 
-<version> ::= <mayor>.<minor>.<fix>[-<qualifier>]
+"<version> ::= <mayor>.<minor>.<fix>[-<qualifier>]"
 
-<mayor>::= {<digit>}
+"<mayor>::= {<digit>}"
 
-<minor>::= {<digit>}
+"<minor>::= {<digit>}"
 
-<fix>::= {<digit>}
+"<fix>::= {<digit>}"
 
-<qualifier>::= SNAPSHOT | M{<digit>} | RC{<digit>}
+"<qualifier>::= SNAPSHOT | M{<digit>} | RC{<digit>}"
 
 
 ### mayor
