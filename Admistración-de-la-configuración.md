@@ -1,21 +1,20 @@
 # Cambios al código fuente
 Conforme al avance del proyecto, los artefactos evolucionan incrementalmente hasta cumplir plenamente con sus requerimientos. Cada uno de los incrementos implica un cambio de estado del artefacto; y una versión representa uno de esos estados relevantes. Una versión constituye una “foto” (un momento estático) de las configuraciones y el código fuente en un instante determinado de su desarrollo.
-
 Todo incremento en el sistema que constituya una versión debe ser discriminado claramente, por lo cual todas las versiones son identificadas con un número único de versión. 
 
 ## Numeración de Versiones
 
 A continuación se realiza una recomendación de la utilización para versionado
 
-"<version> ::= <mayor>.<minor>.<fix>[-<qualifier>]"
+**version ::= <mayor>.<minor>.<fix>[-<qualifier>]**
 
-"<mayor>::= {<digit>}"
+**mayor::= {<digit>}**
 
-"<minor>::= {<digit>}"
+**minor::= {<digit>}**
 
-"<fix>::= {<digit>}"
+**fix::= {<digit>}**
 
-"<qualifier>::= SNAPSHOT | M{<digit>} | RC{<digit>}"
+**qualifier::= SNAPSHOT | M{<digit>} | RC{<digit>}**
 
 
 ### mayor
